@@ -1551,6 +1551,12 @@ export function Settings() {
             </Popover>
           </ListItem>
 
+          <ListItem title="学生信息">
+            <span style={{ color: "#666", fontSize: "14px" }}>
+              姓名：洪紫铭 | 学号：202535720110
+            </span>
+          </ListItem>
+
           <ListItem
             title={Locale.Settings.Update.Version(currentVersion ?? "unknown")}
             subTitle={
